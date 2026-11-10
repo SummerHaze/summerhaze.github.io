@@ -1,0 +1,101 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #202b26;
+  background: #f7f8f2;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 48rem;
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+}
+
+.home {
+  margin-block: clamp(2rem, 12vh, 7rem);
+}
+
+.app-icon {
+  display: block;
+  border-radius: 24%;
+}
+
+.eyebrow, .meta {
+  color: #445c4f;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 8vw, 4rem);
+  margin-block: .45em .25em;
+}
+
+.lead {
+  max-width: 35rem;
+  font-size: clamp(1.15rem, 3vw, 1.45rem);
+}
+
+a {
+  color: #24533c;
+  text-underline-offset: .15em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 3px solid #24533c;
+  outline-offset: 4px;
+}
+
+.actions, .site-nav, .languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1rem;
+  align-items: center;
+}
+
+.site-nav {
+  padding-block-end: .75rem;
+  border-block-end: 1px solid #d6e0d5;
+}
+
+.actions {
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: .6rem 1.1rem;
+  border: 1px solid #24533c;
+  border-radius: .65rem;
+  background: #24533c;
+  color: white;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.secondary {
+  color: #24533c;
+  background: transparent;
+}
+
+.summary {
+  padding: .9rem 1.1rem;
+  margin-block: 1rem 2rem;
+  background: #e6efe3;
+  border-radius: .65rem;
+}
+
+article + article {
+  margin-block-start: 3rem;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid #d6e0d5;
+}
