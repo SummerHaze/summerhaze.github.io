@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "name": "YesGuess CC-CEDICT-derived word-bank catalog",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": {
+    "name": "CC-CEDICT",
+    "snapshot": "2026-09-20",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://cc-cedict.org/wiki/",
+    "downloadUrl": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+    "attribution": "MDBG, CC-CEDICT contributors, and the contributors listed by CC-CEDICT"
+  },
+  "notice": "This catalog contains selected Chinese headwords derived from CC-CEDICT. YesGuess filtered entries by category, manually reviewed and deduplicated them, and does not redistribute CC-CEDICT dictionary definitions. Entries with additional source markers retain those markers; the catalog is offered under CC BY-SA 4.0.",
+  "changes": [
+    "Selected Simplified Chinese headwords from the pinned CC-CEDICT snapshot.",
+    "Used source definitions only for category filtering; definitions are not redistributed.",
+    "Filtered for a face-to-face guessing game, then manually reviewed and deduplicated.",
+    "Some entries also carry THUOCL, Wikidata CC0, or project-reviewed source markers."
+  ],
+  "entries": [
+    {
+      "text": "上衣",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "保温杯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "信箱",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "信纸",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "公交车",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "包装纸",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "卫生巾",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q235693"
+    },
+    {
+      "text": "卫生纸",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "台灯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q3216816+project-reviewed"
+    },
+    {
+      "text": "咖啡机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q211841+project-reviewed"
+    },
+    {
+      "text": "圆珠笔",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q160137+project-reviewed"
+    },
+    {
+      "text": "塑料袋",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q1196111"
+    },
+    {
+      "text": "婴儿床",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q412770"
+    },
+    {
+      "text": "布袋",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "座机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "开瓶器",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "房车",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "手提包",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q467505+project-reviewed"
+    },
+    {
+      "text": "手机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "摄像机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "摇椅",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q14963"
+    },
+    {
+      "text": "显示器",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "毛巾",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q131696+project-reviewed"
+    },
+    {
+      "text": "毛笔",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q494618"
+    },
+    {
+      "text": "洗衣机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q124441+project-reviewed"
+    },
+    {
+      "text": "浴巾",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "游戏机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q8076+project-reviewed"
+    },
+    {
+      "text": "滤纸",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q910257"
+    },
+    {
+      "text": "电动车",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "画笔",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "皮衣",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "相机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "纸巾",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "纸箱",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "茶杯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "菜刀",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "计算器",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "购物袋",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "起床",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "车灯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "酒杯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "量杯",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q907099"
+    },
+    {
+      "text": "钢笔",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q192401+project-reviewed"
+    },
+    {
+      "text": "铅笔",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "门锁",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "闹钟",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+Wikidata-CC0:Q212758+project-reviewed"
+    },
+    {
+      "text": "面包机",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "音箱",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "餐刀",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "餐桌",
+      "category": "dailyLife",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "饭碗",
+      "category": "dailyLife",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "乌龙茶",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q231587+project-reviewed"
+    },
+    {
+      "text": "佛跳墙",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q1133123"
+    },
+    {
+      "text": "八宝粥",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "凉粉",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "凉茶",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q698515"
+    },
+    {
+      "text": "发糕",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "口水鸡",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "吐司",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q6128+project-reviewed"
+    },
+    {
+      "text": "咖啡",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q8486+project-reviewed"
+    },
+    {
+      "text": "啤酒",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q44"
+    },
+    {
+      "text": "地三鲜",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q16860991+project-reviewed"
+    },
+    {
+      "text": "夏威夷果",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "大米",
+      "category": "food",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "夫妻肺片",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q843549"
+    },
+    {
+      "text": "奶茶",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q1884224+project-reviewed"
+    },
+    {
+      "text": "小笼包",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "平菇",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q186451"
+    },
+    {
+      "text": "年糕",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q715544+project-reviewed"
+    },
+    {
+      "text": "担担面",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "杏鲍菇",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "杨桃",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q181560+project-reviewed"
+    },
+    {
+      "text": "松子",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q212933"
+    },
+    {
+      "text": "枇杷",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "果冻",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q4545971+project-reviewed"
+    },
+    {
+      "text": "果汁",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "桑葚",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q11113119+project-reviewed"
+    },
+    {
+      "text": "棉花糖",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q272198+project-reviewed"
+    },
+    {
+      "text": "榴莲",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "毛血旺",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "汤圆",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q115474+project-reviewed"
+    },
+    {
+      "text": "汽水",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "河粉",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "火烧",
+      "category": "food",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "火龙果",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q232755+project-reviewed"
+    },
+    {
+      "text": "炸酱面",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "烧饼",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q3269618+project-reviewed"
+    },
+    {
+      "text": "热干面",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q832338+project-reviewed"
+    },
+    {
+      "text": "爆米花",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q165112+project-reviewed"
+    },
+    {
+      "text": "猕猴桃",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q13194+project-reviewed"
+    },
+    {
+      "text": "瓜子",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "生煎包",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "白粥",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "白酒",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q629266"
+    },
+    {
+      "text": "百香果",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "米粉",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q1322949+project-reviewed"
+    },
+    {
+      "text": "米线",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q7884696+project-reviewed"
+    },
+    {
+      "text": "米饭",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q523224+project-reviewed"
+    },
+    {
+      "text": "粉丝",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q840448"
+    },
+    {
+      "text": "粉条",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "糖果",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "糖葫芦",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "红茶",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q203415+project-reviewed"
+    },
+    {
+      "text": "红酒",
+      "category": "food",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "绿茶",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q484083+project-reviewed"
+    },
+    {
+      "text": "羊肉",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q123122627+project-reviewed"
+    },
+    {
+      "text": "肉夹馍",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "肉松",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q2899201"
+    },
+    {
+      "text": "腊肉",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q104668032"
+    },
+    {
+      "text": "花卷",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q1002439+project-reviewed"
+    },
+    {
+      "text": "茄子",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q12533094+project-reviewed"
+    },
+    {
+      "text": "茉莉花茶",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "茶叶蛋",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q697089+project-reviewed"
+    },
+    {
+      "text": "荔枝",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "蒸饺",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "蚕豆",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q61672189+project-reviewed"
+    },
+    {
+      "text": "蛋糕",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "螺蛳粉",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q7211268+project-reviewed"
+    },
+    {
+      "text": "话梅",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q6539361"
+    },
+    {
+      "text": "豆沙包",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "豆腐",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q177378+project-reviewed"
+    },
+    {
+      "text": "豆腐脑",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "辣子鸡",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q3269362"
+    },
+    {
+      "text": "过桥米线",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q5188689"
+    },
+    {
+      "text": "酱油",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q229385+project-reviewed"
+    },
+    {
+      "text": "酸辣粉",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food"
+    },
+    {
+      "text": "金针菇",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "锅巴",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q7435296"
+    },
+    {
+      "text": "锅贴",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "青团",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "面包",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q7802+project-reviewed"
+    },
+    {
+      "text": "饺子",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q640769+project-reviewed"
+    },
+    {
+      "text": "馄饨",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q553905+project-reviewed"
+    },
+    {
+      "text": "香菇",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+project-reviewed"
+    },
+    {
+      "text": "鸡肉",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q864693+project-reviewed"
+    },
+    {
+      "text": "麻婆豆腐",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q1298577+project-reviewed"
+    },
+    {
+      "text": "麻花",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "麻辣烫",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q3436095+project-reviewed"
+    },
+    {
+      "text": "黄酒",
+      "category": "food",
+      "source": "CC-CEDICT+Wikidata-CC0:Q2724403"
+    },
+    {
+      "text": "龙眼",
+      "category": "food",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "龟苓膏",
+      "category": "food",
+      "source": "CC-CEDICT+THUOCL-food+Wikidata-CC0:Q3054617"
+    },
+    {
+      "text": "传染病",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical"
+    },
+    {
+      "text": "作用力",
+      "category": "science",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "元素",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "分子",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "势能",
+      "category": "science",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "化学反应",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "卫星",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "卵细胞",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical"
+    },
+    {
+      "text": "合力",
+      "category": "science",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "器官",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical"
+    },
+    {
+      "text": "地层",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "地核",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "熔岩",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "玄武岩",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "电子",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    },
+    {
+      "text": "白细胞",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical+project-reviewed"
+    },
+    {
+      "text": "神经系统",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical"
+    },
+    {
+      "text": "精子",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical"
+    },
+    {
+      "text": "红细胞",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical+project-reviewed"
+    },
+    {
+      "text": "组织",
+      "category": "science",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "细胞",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical+project-reviewed"
+    },
+    {
+      "text": "细胞核",
+      "category": "science",
+      "source": "CC-CEDICT+THUOCL-medical+project-reviewed"
+    },
+    {
+      "text": "绝热",
+      "category": "science",
+      "source": "CC-CEDICT"
+    },
+    {
+      "text": "质子",
+      "category": "science",
+      "source": "CC-CEDICT+project-reviewed"
+    }
+  ]
+}
+
+
+
+
